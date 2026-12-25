@@ -7,7 +7,7 @@ Este proyecto estudia la resolución numérica de una ecuación en derivadas par
 Se analiza la ecuación:
 
 $$
-u_t=u_{xx}-u_x+u,\qquad 0<x<1,\quad t>0
+u_t=u_{xx}-u_x+u, 0<x<1, t>0
 $$
 
 sujeta a una condición de contorno de Neumann en \(x=0\), una condición de Dirichlet en \(x=1\) y una condición inicial:
